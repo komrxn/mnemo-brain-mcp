@@ -1,5 +1,5 @@
 """
-CLI entry point for the mnemo-mcp server.
+CLI entry point for the mnemo-brain-mcp server.
 """
 
 import asyncio

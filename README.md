@@ -1,4 +1,4 @@
-# mnemo-mcp
+# mnemo-brain-mcp
 
 MCP (Model Context Protocol) bridge to query your [Mnemo](https://github.com/komrxn/Khusayinbek_brain) second brain from **Claude Code**, **Cursor**, **Cline**, **Windsurf**, and any MCP-compatible AI tool.
 
@@ -11,10 +11,10 @@ If you're using a standalone LightRAG server (not Mnemo), the upstream package w
 ## Install
 
 ```bash
-pip install mnemo-mcp
+pip install mnemo-brain-mcp
 ```
 
-After install the `mnemo-mcp` command is on your `PATH`.
+After install the `mnemo-brain-mcp` command is on your `PATH`.
 
 ## Configure
 
@@ -28,7 +28,7 @@ Edit `~/.claude/claude_mcp_config.json` (or run `claude mcp add`):
 {
   "mcpServers": {
     "mnemo-brain": {
-      "command": "mnemo-mcp",
+      "command": "mnemo-brain-mcp",
       "env": {
         "LIGHTRAG_BASE_URL": "http://localhost:9621",
         "LIGHTRAG_API_KEY": "<paste contents of secrets/lightrag_api_key.txt>"

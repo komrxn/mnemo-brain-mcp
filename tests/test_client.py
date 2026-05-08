@@ -7,7 +7,7 @@ import json
 from unittest.mock import AsyncMock, MagicMock, patch
 import httpx
 
-from mnemo_mcp.client import (
+from mnemo_brain_mcp.client import (
     LightRAGClient,
     LightRAGError,
     LightRAGConnectionError,
@@ -17,7 +17,7 @@ from mnemo_mcp.client import (
     LightRAGTimeoutError,
     LightRAGServerError
 )
-from mnemo_mcp.models import (
+from mnemo_brain_mcp.models import (
     TextDocument,
     InsertResponse,
     QueryResponse,

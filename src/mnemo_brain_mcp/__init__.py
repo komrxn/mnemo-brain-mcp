@@ -1,5 +1,5 @@
 """
-mnemo-mcp — MCP bridge for the Mnemo second brain (LightRAG-backed).
+mnemo-brain-mcp — MCP bridge for the Mnemo second brain (LightRAG-backed).
 
 Friendly fork of desimpkins/daniel-lightrag-mcp (MIT). Renamed for a clean
 PyPI install for Mnemo users; protocol logic is identical to the upstream.

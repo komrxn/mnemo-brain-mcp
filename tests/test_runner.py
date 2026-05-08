@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Test runner script for mnemo-mcp test suite.
+Test runner script for mnemo-brain-mcp test suite.
 """
 
 import sys
@@ -27,7 +27,7 @@ def run_tests(test_type: str = "all", verbose: bool = False, coverage: bool = Fa
     
     # Add coverage if requested
     if coverage:
-        cmd.extend(["--cov=mnemo_mcp", "--cov-report=term-missing", "--cov-report=html"])
+        cmd.extend(["--cov=mnemo_brain_mcp", "--cov-report=term-missing", "--cov-report=html"])
     
     # Add specific test selection
     if test_type == "unit":
@@ -66,7 +66,7 @@ def run_tests(test_type: str = "all", verbose: bool = False, coverage: bool = Fa
 
 def main():
     """Main entry point."""
-    parser = argparse.ArgumentParser(description="Run mnemo-mcp tests")
+    parser = argparse.ArgumentParser(description="Run mnemo-brain-mcp tests")
     parser.add_argument(
         "test_type",
         nargs="?",

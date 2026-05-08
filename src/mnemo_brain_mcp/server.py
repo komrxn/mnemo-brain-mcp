@@ -48,7 +48,7 @@ logging.getLogger("httpx").setLevel(logging.WARNING)  # Reduce httpx noise
 logging.getLogger("mcp").setLevel(logging.INFO)
 
 # Initialize the MCP server
-server = Server("mnemo-mcp")
+server = Server("mnemo-brain-mcp")
 
 # Global client instance
 lightrag_client: Optional[LightRAGClient] = None
@@ -2137,7 +2137,7 @@ async def main():
     try:
         logger.info("SERVER INITIALIZATION:")
         logger.info("  - Validating server configuration...")
-        logger.info(f"  - Server name: mnemo-mcp")
+        logger.info(f"  - Server name: mnemo-brain-mcp")
         logger.info(f"  - Server object: {server}")
         logger.info(f"  - Server type: {type(server)}")
         
@@ -2159,7 +2159,7 @@ async def main():
             
             # Create initialization options
             init_options = InitializationOptions(
-                server_name="mnemo-mcp",
+                server_name="mnemo-brain-mcp",
                 server_version="0.1.0",
                 capabilities=capabilities,
             )

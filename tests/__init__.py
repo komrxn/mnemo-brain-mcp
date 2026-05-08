@@ -1,1 +1,1 @@
-# Test package for mnemo-mcp
+# Test package for mnemo-brain-mcp

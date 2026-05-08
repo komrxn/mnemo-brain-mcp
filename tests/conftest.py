@@ -1,5 +1,5 @@
 """
-Pytest configuration and fixtures for mnemo-mcp tests.
+Pytest configuration and fixtures for mnemo-brain-mcp tests.
 """
 
 import pytest
@@ -8,8 +8,8 @@ from typing import Dict, Any, AsyncGenerator
 from unittest.mock import AsyncMock, MagicMock
 import httpx
 
-from mnemo_mcp.client import LightRAGClient
-from mnemo_mcp.server import server
+from mnemo_brain_mcp.client import LightRAGClient
+from mnemo_brain_mcp.server import server
 
 
 @pytest.fixture(scope="session")

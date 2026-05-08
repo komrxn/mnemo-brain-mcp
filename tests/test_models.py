@@ -6,7 +6,7 @@ import pytest
 from typing import Dict, Any
 from pydantic import ValidationError
 
-from mnemo_mcp.models import (
+from mnemo_brain_mcp.models import (
     # Enums
     DocStatus, QueryMode, PipelineStatus,
     # Common models

@@ -1,6 +1,6 @@
-# Test Suite for mnemo-mcp
+# Test Suite for mnemo-brain-mcp
 
-This directory contains a comprehensive test suite for the mnemo-mcp, covering all 22 MCP tools with unit tests, integration tests, and validation tests.
+This directory contains a comprehensive test suite for the mnemo-brain-mcp, covering all 22 MCP tools with unit tests, integration tests, and validation tests.
 
 ## Test Structure
 
