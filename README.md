@@ -1,10 +1,10 @@
 # mnemo-brain-mcp
 
-MCP (Model Context Protocol) bridge to query your [Mnemo](https://github.com/komrxn/Khusayinbek_brain) second brain from **Claude Code**, **Cursor**, **Cline**, **Windsurf**, and any MCP-compatible AI tool.
+MCP (Model Context Protocol) bridge to query your [Mnemo](https://github.com/komrxn/Mnemo) second brain from **Claude Code**, **Cursor**, **Cline**, **Windsurf**, and any MCP-compatible AI tool.
 
 ## What is this?
 
-This is a friendly fork of [`desimpkins/daniel-lightrag-mcp`](https://github.com/desimpkins/daniel-lightrag-mcp). The protocol logic is identical; the package is renamed for one reason: a clean PyPI install for [Mnemo](https://github.com/komrxn/Khusayinbek_brain) users.
+This is a friendly fork of [`desimpkins/daniel-lightrag-mcp`](https://github.com/desimpkins/daniel-lightrag-mcp). The protocol logic is identical; the package is renamed for one reason: a clean PyPI install for [Mnemo](https://github.com/komrxn/Mnemo) users.
 
 If you're using a standalone LightRAG server (not Mnemo), the upstream package works fine — and you'll get upstream's updates faster.
 
