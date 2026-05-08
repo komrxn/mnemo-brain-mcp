@@ -1,6 +1,6 @@
-# Test Suite for Daniel LightRAG MCP Server
+# Test Suite for mnemo-mcp
 
-This directory contains a comprehensive test suite for the Daniel LightRAG MCP Server, covering all 22 MCP tools with unit tests, integration tests, and validation tests.
+This directory contains a comprehensive test suite for the mnemo-mcp, covering all 22 MCP tools with unit tests, integration tests, and validation tests.
 
 ## Test Structure
 

@@ -1,10 +1,13 @@
 """
-Daniel LightRAG MCP Server - A Model Context Protocol server for LightRAG integration.
+mnemo-mcp — MCP bridge for the Mnemo second brain (LightRAG-backed).
+
+Friendly fork of desimpkins/daniel-lightrag-mcp (MIT). Renamed for a clean
+PyPI install for Mnemo users; protocol logic is identical to the upstream.
 """
 
 __version__ = "0.1.0"
-__author__ = "Daniel Simpkins"
-__description__ = "MCP server for LightRAG integration"
+__author__ = "Komron Khakimov"
+__description__ = "MCP bridge for the Mnemo second brain"
 
 from .client import LightRAGClient, LightRAGError
 from .server import server
