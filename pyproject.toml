@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mnemo-mcp"
+version = "0.1.0"
+description = "MCP bridge for the Mnemo second brain — query your LightRAG-backed knowledge graph from Claude Code, Cursor, Cline, and other MCP-compatible AI tools."
+authors = [
+    {name = "Komron Khakimov", email = "komronkhakimov17@gmail.com"}
+]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["mcp", "lightrag", "knowledge-graph", "mnemo", "second-brain", "claude"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Communications :: Chat",
+]
+dependencies = [
+    "mcp>=1.2.0",
+    "httpx>=0.24.0",
+    "pydantic>=2.0.0",
+    "anyio>=3.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/komrxn/Khusayinbek_brain"
+"Upstream fork" = "https://github.com/desimpkins/daniel-lightrag-mcp"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.0.0",
+    "pytest-mock>=3.10.0",
+]
+
+[project.scripts]
+mnemo-mcp = "mnemo_mcp.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
